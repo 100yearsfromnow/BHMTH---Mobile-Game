@@ -30,4 +30,4 @@
 
 ## Build and deploy
 - `npm run dev` (serves on the LAN so you can test on a phone), `npm run build`.
-- Vite `base` is `/bhmth/`. Every push to `main` deploys to GitHub Pages via `.github/workflows/deploy.yml`.
+- Vite `base` is `/BHMTH---Mobile-Game/` (must match the repo name). Every push to `main` deploys to GitHub Pages via `.github/workflows/deploy.yml`.

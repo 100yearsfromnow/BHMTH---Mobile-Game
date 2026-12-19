@@ -8,7 +8,7 @@ Grab holds in time with the monster's heartbeat to scale it fast; miss the beat 
 
 A 3D mobile web game for phones, played in portrait with touch only.
 
-**Play:** https://100yearsfromnow.github.io/bhmth/
+**Play:** https://100yearsfromnow.github.io/BHMTH---Mobile-Game/
 
 ## Dev
 
